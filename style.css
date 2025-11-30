@@ -1,0 +1,166 @@
+* {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: 0;
+  box-sizing: border-box;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 4fr 4fr;
+  grid-template-rows: 1fr 4fr 3fr 2fr;
+  height: 100vh;
+}
+.box {
+  background-color: rgb(227, 65, 65);
+}
+.logo {
+  grid-column: 1/2;
+  grid-row: 1/2;
+}
+.menu {
+  grid-column: 2/4;
+  grid-row: 1/2;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  color: white;
+  font-size: 40px;
+  padding: 29px;
+}
+li {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+
+.menu ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: black;
+  /* font-weight: bold; */
+  gap: 25px;
+  padding: 20px;
+  /* color: white; */
+}
+a {
+  color: white;
+  font-size: 25px;
+}
+
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero {
+  grid-column: 1/4;
+  grid-row: 2/3;
+  padding: 100px;
+}
+.hero h1 {
+  color: white;
+  font-size: 70px;
+}
+.hero p {
+  color: white;
+  font-size: 20px;
+}
+
+.about {
+  grid-column: 1/3;
+  grid-row: 3/4;
+  padding: 60px;
+  color: white;
+  background-color: rgb(56, 55, 55);
+}
+.about h1 {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.about p {
+  font-size: 21px;
+  margin-bottom: 17px;
+}
+.image {
+  grid-column: 3/4;
+  grid-row: 3/4;
+  background-image: url("https://images.unsplash.com/photo-1635097915127-de63889336fd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aW1hZ2UlMjBvZiUyMGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D");
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+}
+.offer {
+  grid-column: 1/3;
+  grid-row: 4/5;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(246, 246, 71);
+  padding: 30px;
+}
+.offer h1 {
+  color: rgb(45, 44, 44);
+  font-size: 43px;
+  margin-bottom: 10px;
+}
+.offer button {
+  background-color: rgb(45, 44, 44);
+  color: white;
+  width: 240px;
+  height: 50px;
+  border-radius: 15px;
+  border: none;
+  font-size: 21px;
+  text-align: center;
+  cursor: pointer;
+}
+button:hover {
+  background-color: rgb(95, 93, 93);
+  color: white;
+  width: 250px;
+  height: 60px;
+  border-radius: 15px;
+  border: none;
+  font-size: 23px;
+  transition: 0.7s ease;
+}
+.contact {
+  grid-column: 3/4;
+  grid-row: 4/5;
+  background-color: rgb(96, 195, 195);
+  padding: 30px;
+}
+.contact h2 {
+  color: white;
+}
+.contact p {
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .menu ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+  }
+}
